@@ -8,7 +8,7 @@ from PIL import Image
 model = load_model("idc_cnn_model.keras")
 
 # Title
-st.title("🩺 Breast Cancer Detection System")
+st.title("🩺 Invasive Ductal Carcinoma (IDC) Detection System")
 st.write("Deep Learning Based IDC Detection using CNN")
 
 # Upload image
